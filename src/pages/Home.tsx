@@ -12,8 +12,8 @@ export default function Home() {
           <span className="accent">modern</span> interfaces.
         </h2>
         <p className="page-text">
-          I'm a front-end developer passionate about building responsive, user-friendly web
-          applications using React and TypeScript. Explore my work and reach out — let's make
+          I'm a frontend developer passionate about building responsive, user friendly web
+          applications using React and TypeScript. Explore my work and reach out, let's make
           something great together.
         </p>
 

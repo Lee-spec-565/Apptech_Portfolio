@@ -19,7 +19,7 @@ export default function About() {
         </h2>
         <p className="page-text">
           I'm an Information Technology student at the University of Baguio with a strong interest
-          in front-end development, UI design, and emerging web technologies. I enjoy turning
+          in frontend development, UI design, and emerging web technologies. I enjoy turning
           ideas into clean, accessible interfaces and learning new frameworks along the way.
         </p>
 

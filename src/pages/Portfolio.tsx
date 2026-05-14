@@ -19,19 +19,19 @@ const terms: Term[] = [
     projects: [
       {
         title: 'UNIT1 Lesson A',
-        description: 'Built my first React components following Unit 1, Lesson A — learned JSX syntax, props, and how to structure a component-based web page.',
+        description: 'Built my first React components following Unit 1, Lesson A. Learned JSX syntax, props, and how to structure a component-based web page.',
         tags: ['React', 'Web Dev'],
         link: 'https://lee-spec-565.github.io/UNIT1_LESSON_A_LING-O/',
       },
       {
         title: 'APTECH FG Lab 2',
-        description: 'First grading AppTech lab — developed a React application practicing component composition, props, and basic state management.',
+        description: 'First grading AppTech lab. Developed a React application practicing component composition, props, and basic state management.',
         tags: ['React', 'Web Dev'],
         link: 'https://lee-spec-565.github.io/APTECH-FG-LAB-2-Ling-o/',
       },
       {
         title: 'APTECH FG Lab 3',
-        description: 'First grading AppTech lab — built on Lab 2 by implementing React hooks (useState, useEffect) and rendering dynamic data within a multi-component layout.',
+        description: 'First grading AppTech lab. Built on Lab 2 by implementing React hooks (useState, useEffect) and rendering dynamic data within a multi-component layout.',
         tags: ['React', 'Web Dev'],
         link: 'https://lee-spec-565.github.io/APTECH-FG-LAB-3-Ling-o/',
       },
@@ -48,13 +48,13 @@ const terms: Term[] = [
       },
       {
         title: 'MG Lab 5',
-        description: 'Extended the MG lab series by adding dynamic behavior with JavaScript — practiced DOM manipulation and event handling.',
+        description: 'Extended the MG lab series by adding dynamic behavior with JavaScript. Practiced DOM manipulation and event handling.',
         tags: ['HTML', 'CSS', 'JavaScript'],
         link: 'https://lee-spec-565.github.io/MG_Lab-5/',
       },
       {
         title: 'Second Sem Mid Lab 3',
-        description: 'Midterm lab for the second semester — designed and built a React UI applying routing, reusable components, and responsive styling.',
+        description: 'Midterm lab for the second semester. Designed and built a React UI applying routing, reusable components, and responsive styling.',
         tags: ['React', 'Web Dev'],
         link: 'https://lee-spec-565.github.io/Second-Sem-MID-LAB3/',
       },
@@ -65,18 +65,18 @@ const terms: Term[] = [
     projects: [
       {
         title: 'Finals Lab 1',
-        description: 'Built a full-stack web application using React on the front end, a REST API on the back end, and MongoDB as the database — handled CRUD operations and connected all three layers end-to-end.',
+        description: 'Built a full-stack web application using React on the front end, a REST API on the back end, and MongoDB as the database. Handled CRUD operations and connected all three layers end to end.',
         tags: ['React', 'Web Dev', 'MongoDB', 'API'],
         link: 'https://lee-spec-565.github.io/Flab1/',
       },
       {
         title: 'Finals Lab 2',
-        description: 'Completed in the school laboratory — continued building on full-stack concepts with React and a back-end API. Checked and graded on-site; not uploaded to GitHub.',
+        description: 'Completed in the school laboratory. Continued building on full-stack concepts with React and a backend API. Checked and graded on site; not uploaded to GitHub.',
         tags: ['React', 'Web Dev', 'API'],
       },
       {
         title: 'Finals Lab 3',
-        description: 'Completed in the school laboratory — final lab activity integrating all learned concepts. Checked and graded on-site; not uploaded to GitHub.',
+        description: 'Completed in the school laboratory. Final lab activity integrating all learned concepts. Checked and graded on site; not uploaded to GitHub.',
         tags: ['React', 'Web Dev', 'API'],
       },
     ],
