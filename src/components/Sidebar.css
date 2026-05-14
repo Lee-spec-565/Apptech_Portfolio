@@ -1,0 +1,79 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sidebar-content {
+  padding-top: 20px;
+}
+
+.hi-text {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.name {
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.05;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.role {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  margin-bottom: 60px;
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.social-icon:hover {
+  background: var(--color-bg-dark);
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.profile-photo {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-photo img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+
+@media (max-width: 900px) {
+  .name {
+    font-size: 40px;
+  }
+  .role {
+    margin-bottom: 30px;
+  }
+}
